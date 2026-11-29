@@ -92,6 +92,19 @@ strong { font-weight: 600; color: var(--text); }
 .news-list { padding: 0; margin: 0; list-style: none; }
 .news-list li { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); gap: .75rem; padding: .16rem 0; }
 .news-list time { color: var(--muted); font-variant-numeric: tabular-nums; }
+.highlighted-projects { padding-bottom: 2.75rem; }
+.highlighted-projects > h2 { margin-bottom: 1.35rem; }
+.highlight-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; align-items: start; }
+.highlight-card { display: flex; flex-direction: column; min-width: 0; }
+.highlight-media { display: block; width: 100%; aspect-ratio: 1; overflow: hidden; border-radius: 8px; border: 1px solid var(--line); text-decoration: none; background: #fff; }
+.highlight-media > img { width: 100%; height: 100%; object-fit: cover; transition: transform .2s ease; }
+.highlight-media:hover > img { transform: scale(1.02); }
+.highlight-copy { margin-top: .75rem; min-width: 0; }
+.highlight-copy h3 { font-family: "Crimson Pro", Georgia, Cambria, serif; font-size: 1.15rem; font-weight: 600; line-height: 1.3; }
+.highlight-copy h3 a { color: var(--text); text-decoration: none; }
+.highlight-copy h3 a:hover { text-decoration: underline; }
+.highlight-tagline { margin: .4rem 0 0; font-size: .92rem; line-height: 1.5; color: var(--body); text-wrap: pretty; }
+.highlight-copy .paper-links { margin-top: .45rem; }
 .publication { display: grid; grid-template-columns: 20% minmax(0, 1fr); gap: 1.5rem; align-items: start; padding: 1.5rem 0; }
 .publications > h2 { margin-bottom: 2rem; }
 .publication-media { display: block; width: 100%; aspect-ratio: 1; overflow: hidden; border-radius: 8px; text-decoration: none; }
@@ -136,6 +149,8 @@ strong { font-weight: 600; color: var(--text); }
   .profile-links { justify-content: center; }
 }
 @media (max-width: 767px) {
+  .highlight-grid { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+  .highlight-media { width: min(100%, 16rem); }
   .publication { grid-template-columns: minmax(0, 1fr); }
   .publication-media { width: min(100%, 16rem); }
 }

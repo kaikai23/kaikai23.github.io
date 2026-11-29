@@ -33,6 +33,29 @@ layout: academic
 
 <script src="{{ '/assets/js/news-scroll.js' | relative_url }}" defer></script>
 
+<section class="highlighted-projects" aria-labelledby="highlights-title" id="highlights">
+  <h2 id="highlights-title">Highlighted Projects</h2>
+  <div class="highlight-grid">
+    {% for item in site.data.highlights %}
+    <article class="highlight-card" aria-labelledby="highlight-{{ item.id }}">
+      <a class="highlight-media" href="{{ item.project | relative_url }}">
+        <img src="{{ item.image | relative_url }}" alt="{{ item.name }}" loading="lazy" width="{{ item.width }}" height="{{ item.height }}">
+      </a>
+      <div class="highlight-copy">
+        <h3 id="highlight-{{ item.id }}"><a href="{{ item.project | relative_url }}">{{ item.name }}</a></h3>
+        <p class="venue">{{ item.venue }}{% if item.award %} <strong>{{ item.award }}</strong>{% endif %}</p>
+        <p class="highlight-tagline">{{ item.tagline }}</p>
+        <div class="paper-links" aria-label="Links for {{ item.name }}">
+          {% if item.project %}<a href="{{ item.project | relative_url }}">Project</a>{% endif %}
+          {% if item.pdf %}<a href="{{ item.pdf }}">Paper</a>{% endif %}
+          {% if item.code %}<a href="{{ item.code }}">Code</a>{% endif %}
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
 <section class="publications" aria-labelledby="publications-title" id="publications">
   <h2 id="publications-title">Publications</h2>
   {% for paper in site.data.publications %}
