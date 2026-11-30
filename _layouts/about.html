@@ -24,7 +24,7 @@ layout: academic
   <ul class="news-list">
     {% assign news = site.news | sort: 'date' | reverse %}
     {% for item in news %}
-    <li><time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%Y' }}</time>
+    <li><time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%Y.%m' }}</time>
       <div>{{ item.content | remove: '<p>' | remove: '</p>' }}</div></li>
     {% endfor %}
   </ul>

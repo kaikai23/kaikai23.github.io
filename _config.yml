@@ -162,7 +162,7 @@ external_sources: []
 
 collections:
   notes:
-    output: true
+    output: false
     permalink: /blog/:path/
   news:
     defaults:
@@ -210,6 +210,12 @@ exclude:
   - assets/pdf/resume_chinese.pdf
   - assets/pdf/diploma_transcripts.pdf
   - _pages/cv.md
+  # Blog and notes are excluded from public site builds.
+  - blog
+  - _posts
+  - _notes
+  - _pages/notes.html
+  - _pages/supermimic-redirect.html
 keep_files:
   - CNAME
   - .nojekyll
@@ -251,7 +257,7 @@ jekyll-minifier:
 # -----------------------------------------------------------------------------
 
 jekyll-archives:
-  enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
+  enabled: [] # blog archives disabled
   layouts:
     year: archive-year
     tag: archive-tag

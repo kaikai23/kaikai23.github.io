@@ -90,7 +90,7 @@ strong { font-weight: 600; color: var(--text); }
 .news-scroll { max-height: var(--news-height, 6.3rem); overflow-y: auto; overscroll-behavior-y: contain; scrollbar-gutter: stable; scrollbar-width: thin; }
 .news-scroll:focus-visible { outline: 2px solid #555; outline-offset: 5px; }
 .news-list { padding: 0; margin: 0; list-style: none; }
-.news-list li { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); gap: .75rem; padding: .16rem 0; }
+.news-list li { display: grid; grid-template-columns: 4.4rem minmax(0, 1fr); gap: .75rem; padding: .16rem 0; }
 .news-list time { color: var(--muted); font-variant-numeric: tabular-nums; }
 .highlighted-projects { padding-bottom: 2.75rem; }
 .highlighted-projects > h2 { margin-bottom: 1.35rem; }
