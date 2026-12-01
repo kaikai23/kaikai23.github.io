@@ -37,12 +37,13 @@ layout: academic
   <h2 id="highlights-title">Highlighted Projects</h2>
   <div class="highlight-grid">
     {% for item in site.data.highlights %}
+    {% assign highlight_url = item.project | default: item.pdf %}
     <article class="highlight-card" aria-labelledby="highlight-{{ item.id }}">
-      <a class="highlight-media" href="{{ item.project | relative_url }}">
+      <a class="highlight-media" href="{{ highlight_url | relative_url }}">
         <img src="{{ item.image | relative_url }}" alt="{{ item.name }}" loading="lazy" width="{{ item.width }}" height="{{ item.height }}">
       </a>
       <div class="highlight-copy">
-        <h3 id="highlight-{{ item.id }}"><a href="{{ item.project | relative_url }}">{{ item.name }}</a></h3>
+        <h3 id="highlight-{{ item.id }}"><a href="{{ highlight_url | relative_url }}">{{ item.name }}</a></h3>
         <p class="venue">{{ item.venue }}{% if item.award %} <strong>{{ item.award }}</strong>{% endif %}</p>
         <p class="highlight-tagline">{{ item.tagline }}</p>
         <div class="paper-links" aria-label="Links for {{ item.name }}">
@@ -59,7 +60,7 @@ layout: academic
 <section class="publications" aria-labelledby="publications-title" id="publications">
   <h2 id="publications-title">Publications</h2>
   {% for paper in site.data.publications %}
-  {% assign paper_url = paper.project | default: paper.paper %}
+  {% assign paper_url = paper.project | default: paper.paper | default: paper.arxiv %}
   <article class="publication" aria-labelledby="{{ paper.id }}">
     {% if paper_url %}
     <a class="publication-media" href="{{ paper_url | relative_url }}" tabindex="-1" aria-hidden="true">
@@ -89,4 +90,9 @@ layout: academic
     </div>
   </article>
   {% endfor %}
+</section>
+
+<section class="archive-section" aria-labelledby="service-title" id="service" style="margin-top: 2.5rem;">
+  <h2 id="service-title">Academic Service</h2>
+  <p>Reviewer for CVPR, ICML, ICLR, ECCV, and NeurIPS.</p>
 </section>

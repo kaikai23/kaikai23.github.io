@@ -3,6 +3,5 @@ permalink: /robots.txt
 ---
 User-agent: *
 Disallow: /yifei_liu_cv.pdf
-Disallow: /preview-2026/
 
 Sitemap: {{ site.baseurl | prepend: site.url }}/sitemap.xml

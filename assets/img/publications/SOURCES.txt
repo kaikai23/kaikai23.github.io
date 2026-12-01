@@ -21,3 +21,11 @@ Both show the entire group of three people. Composed into a 600x600 thumbnail.
 ../svit.png (original local project teaser)
 
 svit.webp and svit-prediction.webp are previous thumbnails, no longer displayed.
+
+PhotoFlow (photoflow.webp): left barbershop hero scene + first iteration row,
+padded on white and resized to 600x600 WebP.
+https://arxiv.org/html/2605.23771v1/teaser.png
+
+ROMEO (romeo.webp): rows 2 & 3 (bicycle & soccer ball), input photos paired
+with post-joint-optimization front-view meshes, composed to 600x600 WebP.
+https://algvr.github.io/romeo/static/images/reconstructions.png

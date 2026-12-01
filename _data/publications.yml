@@ -20,7 +20,7 @@
   pdf: https://arxiv.org/pdf/2603.07660.pdf
   arxiv: https://arxiv.org/abs/2603.07660
   code: https://github.com/Visionary-Laboratory/Holi-Spatial
-  summary: "We build an automatic pipeline that turns raw videos into accurate and semantically aligned 3DGS and constructs instance- and camera-level spatial QA data; finetuning on it can improve open-source VLMs across multiple public spatial benchmarks."
+  summary: "We build an automatic pipeline that turns raw videos into accurate and semantically aligned 3DGS and constructs ~1.25M geometry-grounded spatial QA pairs; finetuning on it improves open-source VLMs across multiple public spatial benchmarks."
 
 - id: proxy-gs
   title: "Proxy-GS: Unified Occlusion Priors for Training and Inference in Structured 3D Gaussian Splatting"
@@ -34,7 +34,18 @@
   pdf: https://arxiv.org/pdf/2509.24421.pdf
   arxiv: https://arxiv.org/abs/2509.24421
   code: https://github.com/Visionary-Laboratory/Proxy-GS
-  summary: "We render a depth map from a proxy mesh to cull occluded Gaussians, eliminating long-overlooked occlusion redundancy in 3DGS. This hybrid rendering strategy leads to large speedups for large-scale rendering under heavy occlusions."
+  summary: "We render a depth map from a proxy mesh to cull occluded Gaussians before MLP decoding, eliminating occlusion redundancy and delivering 3.15x-4.47x faster rendering on large-scale urban scenes."
+
+- id: photoflow
+  title: "PhotoFlow: Agentic 3D Virtual Photography Missions"
+  authors: "Jiarui Guo, Haojia Wei, Yiming Zhang, <strong>Yifei Liu</strong>, Yuning Gong, Hongjie Zhang, Xue Yang, Zhihang Zhong"
+  venue: "NeurIPS, 2026"
+  image: /assets/img/publications/photoflow.webp
+  width: 600
+  height: 600
+  pdf: https://arxiv.org/pdf/2605.23771.pdf
+  arxiv: https://arxiv.org/abs/2605.23771
+  summary: "An agentic 3D virtual photography framework enabling autonomous camera planning, iterative critique, and multi-step visual mission execution in 3D scenes."
 
 - id: visionary
   title: "Visionary: The World Model Carrier Built on WebGPU-Powered Gaussian Splatting Platform"
@@ -47,7 +58,7 @@
   pdf: https://arxiv.org/pdf/2512.08478.pdf
   arxiv: https://arxiv.org/abs/2512.08478
   code: https://github.com/Visionary-Laboratory/visionary
-  summary: "A web-native WebGPU platform for real-time Gaussian splatting, mesh rendering, and per-frame ONNX inference."
+  summary: "A web-native WebGPU platform for real-time Gaussian splatting, mesh rendering, and per-frame ONNX inference, achieving 10.55x geometric-mean speedup over World Labs SparkJS."
 
 - id: maskgaussian
   title: "MaskGaussian: Adaptive 3D Gaussian Representation from Probabilistic Masks"
@@ -60,7 +71,18 @@
   pdf: https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_MaskGaussian_Adaptive_3D_Gaussian_Representation_from_Probabilistic_Masks_CVPR_2025_paper.pdf
   arxiv: https://arxiv.org/abs/2412.20522
   code: https://github.com/kaikai23/MaskGaussian
-  summary: "We propose a learnable mask for selecting 3D Gaussians during training by incorporating it into the strict rendering equation of 3DGS, and write a custom backward CUDA kernel to avoid vanishing gradients for zeroed Gaussians. This leads to 2x-3x faster rendering with almost no quality degradation."
+  summary: "We propose a learnable probabilistic mask incorporated directly into the 3DGS rendering equation with custom CUDA forward/backward kernels, achieving 2.05x-3.16x faster rendering with minimal quality loss. Adopted in Tencent Hunyuan HY-World 2.0 for adaptive 3DGS pruning."
+
+- id: romeo
+  title: "ROMEO: Revisiting Optimization Methods for Reconstructing 3D Human-Object Interaction Models From Images"
+  authors: "Alexey Gavryushin, <strong>Yifei Liu</strong>, Daoji Huang, Yen-Ling Kuo, Julien Valentin, Luc Van Gool, Otmar Hilliges, Xi Wang"
+  venue: "ECCV T-CAP Workshop, 2024"
+  award: "Best Paper Award"
+  image: /assets/img/publications/romeo.webp
+  width: 600
+  height: 600
+  project: https://algvr.github.io/romeo/
+  summary: "We introduce a scale-invariant relative depth-ratio loss for reconstructing occluded 3D human-object interactions from single images, reducing Chamfer error by 17.7%/24.4% over PHOSA without manual contact annotations."
 
 - id: svit
   title: "Revisiting Token Pruning for Object Detection and Instance Segmentation"
@@ -72,4 +94,4 @@
   project: /SViT-project-page/index.html
   pdf: https://arxiv.org/pdf/2306.07050.pdf
   code: https://github.com/uzh-rpg/svit
-  summary: "We first adapt token pruning to dense prediction tasks, where directly discarding tokens hurts dense feature maps. By dynamically reactivating unselected tokens, we achieve high pruning rates with little performance loss."
+  summary: "We first adapt token pruning to dense prediction tasks, where directly discarding tokens hurts dense feature maps. By dynamically reactivating unselected tokens, we achieve high pruning rates with little performance loss (100+ citations)."

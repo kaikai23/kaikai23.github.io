@@ -1,3 +1,12 @@
+- id: maskgaussian-plus-plus
+  name: "MaskGaussian++"
+  venue: "TPAMI, 2026"
+  image: /assets/img/publications/maskgaussian-plus-plus-building-ssim-large-labels.webp
+  width: 600
+  height: 600
+  pdf: https://ieeexplore.ieee.org/document/11724579
+  tagline: "Unified probabilistic masking for neural, 4D, and multi-GPU 3DGS with a 2x primitive scaling law."
+
 - id: holi-spatial
   name: "Holi-Spatial"
   venue: "ICML, 2026"
@@ -19,15 +28,4 @@
   project: https://maskgaussian.github.io/
   pdf: https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_MaskGaussian_Adaptive_3D_Gaussian_Representation_from_Probabilistic_Masks_CVPR_2025_paper.pdf
   code: https://github.com/kaikai23/MaskGaussian
-  tagline: "Adaptive 3D Gaussian Splatting compression via learnable probabilistic masks."
-
-- id: svit
-  name: "Selective ViT"
-  venue: "WACV, 2024"
-  image: /assets/img/publications/svit-token-usage.webp
-  width: 600
-  height: 600
-  project: /SViT-project-page/index.html
-  pdf: https://arxiv.org/pdf/2306.07050.pdf
-  code: https://github.com/uzh-rpg/svit
-  tagline: "Token pruning with dynamic reactivation for object detection and instance segmentation."
+  tagline: "Adaptive 3DGS pruning via custom CUDA masked rasterization; adopted in Tencent Hunyuan HY-World 2.0."
